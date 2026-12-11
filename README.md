@@ -1,6 +1,6 @@
 # Análisis y Diseño de Soluciones Web
 
-Página web dinámica y responsive con 4 unidades desplegables: conceptos, importancia a futuro (2027+) y herramientas de cada tema.
+Página web dinámica y responsive con 4 unidades desplegables: conceptos, importancia a futuro (2027+2028) y herramientas de cada tema.
 
 https://andresfelipeoq.github.io/Analisis-y-Dise-o-de-Soluciones-Web/
 
